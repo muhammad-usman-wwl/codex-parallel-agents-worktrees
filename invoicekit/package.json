@@ -1,0 +1,1 @@
+{"description":"A tiny invoicing library — built by three AI agents in parallel.","name":"invoicekit","scripts":{"demo":"node demo.js","test":"node --test"},"type":"module","version":"1.0.0"}
